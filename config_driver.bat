@@ -14,7 +14,8 @@ echo -------------------------
 echo BASE_DOMAIN: %BASE_DOMAIN%
 echo ADMIN_PORT: %ADMIN_PORT%
 echo WLS_USER: %WLS_USER%
-echo PASSWORD: %PASSWORD%
+rem echo PASSWORD: %PASSWORD%
+echo PASSWORD: XXXXXX
 echo -------------------------
 echo.
 
@@ -35,7 +36,8 @@ set /p NEW_VALUE="Enter new value for WLS_USER [%WLS_USER%]: "
 if not "%NEW_VALUE%"=="" set "WLS_USER=%NEW_VALUE%"
 
 echo.
-set /p NEW_VALUE="Enter new value for PASSWORD [%PASSWORD%]: "
+::set /p NEW_VALUE="Enter new value for PASSWORD [%PASSWORD%]: "
+set /p NEW_VALUE="Enter new value for PASSWORD [XXXXXX]: "
 if not "%NEW_VALUE%"=="" set "PASSWORD=%NEW_VALUE%"
 
 echo.
@@ -44,7 +46,8 @@ echo -------------------------
 echo BASE_DOMAIN: %BASE_DOMAIN%
 echo ADMIN_PORT: %ADMIN_PORT%
 echo WLS_USER: %WLS_USER%
-echo PASSWORD: %PASSWORD%
+::echo PASSWORD: %PASSWORD%
+echo PASSWORD: XXXXXX
 echo -------------------------
 
 :END
